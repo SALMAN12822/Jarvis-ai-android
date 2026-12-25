@@ -23,4 +23,4 @@ This is the first Android prototype for the requested JARVIS AI app.
 4. The debug APK is normally created at `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Next development step
-Add a small secure backend that stores provider API keys server-side, then connect chat, image generation, speech, and video/audio generation services. Add real owner sign-in and server-side permissions before public release.
+Add a small secure backend that stores provider API keys server-side, then connect chat, image generation, speech, and video/audio generation services. Add real owner sign-in and server-side permissions before public release. 
